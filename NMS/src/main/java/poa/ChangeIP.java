@@ -24,6 +24,7 @@ public class ChangeIP {
             case "12111" -> ChangeIP12111.changeIp(player, ip, port);
             case "2612" -> ChangeIP2612.changeIp(player, ip, port);
             case "262" -> ChangeIP262.changeIp(player, ip, port);
+            case "263" -> ChangeIP263.changeIp(player, ip, port);
         }
 
     }

@@ -569,6 +569,42 @@ public class RegisterParticle {
                     }
                 }, EventValues.TIME_NOW);
             }
+            case "263" -> {
+                EventValues.registerEventValue(ParticleEvent263.class, Particle.class, new Getter<>() {
+                    @Override
+                    public Particle get(ParticleEvent263 event) {
+                        return event.getParticle();
+                    }
+                }, EventValues.TIME_NOW);
+
+                EventValues.registerEventValue(ParticleEvent263.class, Integer.class, new Getter<>() {
+                    @Override
+                    public Integer get(ParticleEvent263 event) {
+                        return event.getCount();
+                    }
+                }, EventValues.TIME_NOW);
+
+                EventValues.registerEventValue(ParticleEvent263.class, Float.class, new Getter<>() {
+                    @Override
+                    public Float get(ParticleEvent263 event) {
+                        return event.getMaxSpeed();
+                    }
+                }, EventValues.TIME_NOW);
+
+                EventValues.registerEventValue(ParticleEvent263.class, Vector.class, new Getter<>() {
+                    @Override
+                    public Vector get(ParticleEvent263 event) {
+                        return event.getOffset();
+                    }
+                }, EventValues.TIME_NOW);
+
+                EventValues.registerEventValue(ParticleEvent263.class, Location.class, new Getter<>() {
+                    @Override
+                    public Location get(ParticleEvent263 event) {
+                        return event.getLocation();
+                    }
+                }, EventValues.TIME_NOW);
+            }
         }
     }
 }

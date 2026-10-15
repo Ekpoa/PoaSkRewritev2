@@ -24,6 +24,7 @@ public class SetFast {
             case "12111" -> SetFast12111.setFast(locations, blockData);
             case "2612" -> SetFast2612.setFast(locations, blockData);
             case "262" -> SetFast262.setFast(locations, blockData);
+            case "263" -> SetFast263.setFast(locations, blockData);
         }
     }
 
@@ -45,6 +46,7 @@ public class SetFast {
             case "12111" -> SetFast12111.setFaster(location, location2, blockData);
             case "2612" -> SetFast2612.setFaster(location, location2, blockData);
             case "262" -> SetFast262.setFaster(location, location2, blockData);
+            case "263" -> SetFast263.setFaster(location, location2, blockData);
         }
     }
 
@@ -66,6 +68,7 @@ public class SetFast {
             case "12111" -> SetFast12111.replaceFast(location, location2, from, to);
             case "2612" -> SetFast2612.replaceFast(location, location2, from, to);
             case "262" -> SetFast262.replaceFast(location, location2, from, to);
+            case "263" -> SetFast263.replaceFast(location, location2, from, to);
         }
     }
 

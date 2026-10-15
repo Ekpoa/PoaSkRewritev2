@@ -24,6 +24,7 @@ public class ItemCooldown {
             case "12111" -> ItemCooldown12111.itemCooldown(item, ticks);
             case "2612" -> ItemCooldown2612.itemCooldown(item, ticks);
             case "262" -> ItemCooldown262.itemCooldown(item, ticks);
+            case "263" -> ItemCooldown263.itemCooldown(item, ticks);
             default -> null;
         };
 

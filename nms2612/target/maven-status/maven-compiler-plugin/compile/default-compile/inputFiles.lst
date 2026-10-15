@@ -5,6 +5,7 @@ C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\guardian\Guardi
 C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\packets\AnimationPacket2612.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\packets\AttributePacket2612.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\packets\CameraPacket2612.java
+C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\packets\ChangeVision2612.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\packets\FakeDeathAnimation2612.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\packets\FakeEntity2612.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\packets\FakePlayer2612.java
@@ -39,3 +40,4 @@ C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\util\GetBlockId
 C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\util\GetPose2612.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\util\Messages2612.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\util\PoaPlugin2612.java
+C:\Users\alex\Documents\PoaSkRewritev2\nms2612\src\main\java\poa\util\RefreshPlayer2612.java

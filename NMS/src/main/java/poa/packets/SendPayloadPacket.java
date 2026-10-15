@@ -23,10 +23,11 @@ public class SendPayloadPacket {
             case "1216" -> SendPayloadPacket1216.sendGameTestMarker(player, location, text, color, durationMs);
             case "1217" -> SendPayloadPacket1217.sendGameTestMarker(player, location, text, color, durationMs);
             case "1218" -> SendPayloadPacket1218.sendGameTestMarker(player, location, text, color, durationMs);
-            case "12110" -> SendPayloadPacket12110.sendGameTestMarker(player, location, text, color, durationMs);
-            case "12111" -> SendPayloadPacket12111.sendGameTestMarker(player, location, text, color, durationMs);
-            case "2612" -> SendPayloadPacket2612.sendGameTestMarker(player, location, text, color, durationMs);
-            case "262" -> SendPayloadPacket262.sendGameTestMarker(player, location, text, color, durationMs);
+            case "12110" -> DebugMarkers.send(player, location, text, color, durationMs);
+            case "12111" -> DebugMarkers.send(player, location, text, color, durationMs);
+            case "2612" -> DebugMarkers.send(player, location, text, color, durationMs);
+            case "262" -> DebugMarkers.send(player, location, text, color, durationMs);
+            case "263" -> DebugMarkers.send(player, location, text, color, durationMs);
         }
     }
 
@@ -48,6 +49,7 @@ public class SendPayloadPacket {
             case "12111" -> SendPayloadPacket12111.sendBrandPayload(player, brand);
             case "2612" -> SendPayloadPacket2612.sendBrandPayload(player, brand);
             case "262" -> SendPayloadPacket262.sendBrandPayload(player, brand);
+            case "263" -> SendPayloadPacket263.sendBrandPayload(player, brand);
         }
     }
 

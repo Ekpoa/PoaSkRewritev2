@@ -22,6 +22,7 @@ public class FakeDeathAnimation {
             case "12111" -> FakeDeathAnimation12111.packet(id);
             case "2612" -> FakeDeathAnimation2612.packet(id);
             case "262" -> FakeDeathAnimation262.packet(id);
+            case "263" -> FakeDeathAnimation263.packet(id);
             default -> null;
         };
     }

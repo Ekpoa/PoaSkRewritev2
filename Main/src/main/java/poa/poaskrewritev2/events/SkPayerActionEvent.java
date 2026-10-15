@@ -27,6 +27,7 @@ public class SkPayerActionEvent extends SkriptEvent {
             case "12111" -> Skript.registerEvent("Player Action", SkPayerActionEvent.class, PlayerActionEvent12111.class, "player action packet");
             case "2612" -> Skript.registerEvent("Player Action", SkPayerActionEvent.class, PlayerActionEvent2612.class, "player action packet");
             case "262" -> Skript.registerEvent("Player Action", SkPayerActionEvent.class, PlayerActionEvent262.class, "player action packet");
+            case "263" -> Skript.registerEvent("Player Action", SkPayerActionEvent.class, PlayerActionEvent263.class, "player action packet");
         }
         RegisterPlayerAction.registerValues();
     }

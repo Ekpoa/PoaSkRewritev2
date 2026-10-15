@@ -137,8 +137,10 @@ public class PacketHandler121 extends ChannelDuplexHandler {
                 final AllPacketEvent121 allPacketEvent = new AllPacketEvent121(player, true);
                 allPacketEvent.setPacket(packet);
                 pluginManager.callEvent(allPacketEvent);
-                if (allPacketEvent.isCancelled())
+                if (allPacketEvent.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
             }
 
 
@@ -252,11 +254,11 @@ public class PacketHandler121 extends ChannelDuplexHandler {
                 particleEvent.setWorld(player.getWorld());
                 particleEvent.setX(particlesPacket.getX());
                 particleEvent.setY(particlesPacket.getY());
-                particleEvent.setY(particlesPacket.getY());
+                particleEvent.setZ(particlesPacket.getZ());
 
                 particleEvent.setXOffset(particlesPacket.getXDist());
                 particleEvent.setYOffset(particlesPacket.getYDist());
-                particleEvent.setYOffset(particlesPacket.getYDist());
+                particleEvent.setZOffset(particlesPacket.getZDist());
 
                 particleEvent.setMaxSpeed(particlesPacket.getMaxSpeed());
 
@@ -264,8 +266,10 @@ public class PacketHandler121 extends ChannelDuplexHandler {
                 pluginManager.callEvent(particleEvent);
 
 
-                if (particleEvent.isCancelled())
+                if (particleEvent.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
             } else if (packet instanceof ClientboundSystemChatPacket chatPacket) {
                 final Component component = Components121.componentActual(chatPacket.content());
 
@@ -278,8 +282,10 @@ public class PacketHandler121 extends ChannelDuplexHandler {
 
                 pluginManager.callEvent(chatPacketEvent1206);
 
-                if (chatPacketEvent1206.isCancelled())
+                if (chatPacketEvent1206.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
             } else if (packet instanceof ClientboundPlayerChatPacket chatPacket) {
                 String message;
                 if (chatPacket.unsignedContent() != null)
@@ -296,8 +302,10 @@ public class PacketHandler121 extends ChannelDuplexHandler {
 
                 pluginManager.callEvent(playerChatPacketEvent121);
 
-                if (playerChatPacketEvent121.isCancelled())
+                if (playerChatPacketEvent121.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
 
             }
 
@@ -314,8 +322,10 @@ public class PacketHandler121 extends ChannelDuplexHandler {
                 blockUpdateEvent121.setMaterial(blockUpdatePacket.getBlockState().getBukkitMaterial());
 
                 pluginManager.callEvent(blockUpdateEvent121);
-                if(blockUpdateEvent121.isCancelled())
+                if (blockUpdateEvent121.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
 
                 if (blockUpdateEvent121.getBlockData() != blockData) {
                     ClientboundBlockUpdatePacket newPacket = new ClientboundBlockUpdatePacket(pos, ((CraftBlockData) blockUpdateEvent121.getBlockData()).getState());
@@ -336,8 +346,10 @@ public class PacketHandler121 extends ChannelDuplexHandler {
                 soundEvent1211.setSource(soundPacket.getSource().getName());
                 pluginManager.callEvent(soundEvent1211);
 
-                if(soundEvent1211.isCancelled())
+                if (soundEvent1211.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
 
             }
             else if(packet instanceof ClientboundSoundEntityPacket soundPacket){
@@ -350,8 +362,10 @@ public class PacketHandler121 extends ChannelDuplexHandler {
                 soundEvent1211.setSource(soundPacket.getSource().getName());
                 pluginManager.callEvent(soundEvent1211);
 
-                if(soundEvent1211.isCancelled())
+                if (soundEvent1211.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
             }
 
 

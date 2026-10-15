@@ -9,6 +9,7 @@ import org.jetbrains.annotations.Nullable;
 import poa.packets.packetListener.ChunkDataPacketEvent1211;
 import poa.packets.packetListener.events.*;
 import poa.util.BukkitVersion;
+import poa.poaskrewritev2.events.eventvalues.RegisterChunkData;
 
 public class SkChunkDataPacketEvent extends SkriptEvent {
 
@@ -88,8 +89,15 @@ public class SkChunkDataPacketEvent extends SkriptEvent {
                     ChunkDataPacketEvent262.class,
                     "chunk data packet"
             );
+            case "263" -> Skript.registerEvent(
+                    "Chunk Data Packet",
+                    SkChunkDataPacketEvent.class,
+                    ChunkDataPacketEvent263.class,
+                    "chunk data packet"
+            );
 
         }
+        RegisterChunkData.registerValues();
     }
 
     @Override

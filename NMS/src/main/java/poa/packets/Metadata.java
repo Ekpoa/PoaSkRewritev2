@@ -39,9 +39,11 @@ public class Metadata {
             case "12111" ->
                     Metadata12111.basePacketForEntity(id, fire, invisible, glow, name, nameVisible, silent, gravity, pose);
             case "2612" ->
-                    Metadata12111.basePacketForEntity(id, fire, invisible, glow, name, nameVisible, silent, gravity, pose);
+                    Metadata2612.basePacketForEntity(id, fire, invisible, glow, name, nameVisible, silent, gravity, pose);
             case "262" ->
-                    Metadata12111.basePacketForEntity(id, fire, invisible, glow, name, nameVisible, silent, gravity, pose);
+                    Metadata262.basePacketForEntity(id, fire, invisible, glow, name, nameVisible, silent, gravity, pose);
+            case "263" ->
+                    Metadata263.basePacketForEntity(id, fire, invisible, glow, name, nameVisible, silent, gravity, pose);
             default -> null;
         };
     }
@@ -62,6 +64,7 @@ public class Metadata {
     Metadata12111 metadata12111;
     Metadata2612 metadata2612;
     Metadata262 metadata262;
+    Metadata263 metadata263;
 
 
     public Metadata(int id) {
@@ -82,6 +85,7 @@ public class Metadata {
             case "12111" -> metadata12111 = new Metadata12111(id);
             case "2612" -> metadata2612 = new Metadata2612(id);
             case "262" -> metadata262 = new Metadata262(id);
+            case "263" -> metadata263 = new Metadata263(id);
         }
     }
 
@@ -103,6 +107,7 @@ public class Metadata {
             case "12111" -> metadata12111.setOnFire(onFire);
             case "2612" -> metadata2612.setOnFire(onFire);
             case "262" -> metadata262.setOnFire(onFire);
+            case "263" -> metadata263.setOnFire(onFire);
         }
     }
 
@@ -124,6 +129,7 @@ public class Metadata {
             case "12111" -> metadata12111.setInvisible(invisible);
             case "2612" -> metadata2612.setInvisible(invisible);
             case "262" -> metadata262.setInvisible(invisible);
+            case "263" -> metadata263.setInvisible(invisible);
         }
     }
 
@@ -145,6 +151,7 @@ public class Metadata {
             case "12111" -> metadata12111.setGlow(glow);
             case "2612" -> metadata2612.setGlow(glow);
             case "262" -> metadata262.setGlow(glow);
+            case "263" -> metadata263.setGlow(glow);
         }
     }
 
@@ -166,6 +173,7 @@ public class Metadata {
             case "12111" -> metadata12111.setName(name);
             case "2612" -> metadata2612.setName(name);
             case "262" -> metadata262.setName(name);
+            case "263" -> metadata263.setName(name);
         }
     }
 
@@ -187,6 +195,7 @@ public class Metadata {
             case "12111" -> metadata12111.setNameVisible(nameVisible);
             case "2612" -> metadata2612.setNameVisible(nameVisible);
             case "262" -> metadata262.setNameVisible(nameVisible);
+            case "263" -> metadata263.setNameVisible(nameVisible);
         }
     }
 
@@ -209,6 +218,7 @@ public class Metadata {
             case "12111" -> metadata12111.setSilent(silent);
             case "2612" -> metadata2612.setSilent(silent);
             case "262" -> metadata262.setSilent(silent);
+            case "263" -> metadata263.setSilent(silent);
         }
     }
 
@@ -230,6 +240,7 @@ public class Metadata {
             case "12111" -> metadata12111.setGravity(hasGravity);
             case "2612" -> metadata2612.setGravity(hasGravity);
             case "262" -> metadata262.setGravity(hasGravity);
+            case "263" -> metadata263.setGravity(hasGravity);
         }
     }
 
@@ -251,6 +262,7 @@ public class Metadata {
             case "12111" -> metadata12111.setPose(pose);
             case "2612" -> metadata2612.setPose(pose);
             case "262" -> metadata262.setPose(pose);
+            case "263" -> metadata263.setPose(pose);
         }
     }
 
@@ -272,6 +284,7 @@ public class Metadata {
             case "12111" -> metadata12111.setHealth(health);
             case "2612" -> metadata2612.setHealth(health);
             case "262" -> metadata262.setHealth(health);
+            case "263" -> metadata263.setHealth(health);
         }
     }
 
@@ -293,6 +306,7 @@ public class Metadata {
             case "12111" -> metadata12111.setRemainingAir(air);
             case "2612" -> metadata2612.setRemainingAir(air);
             case "262" -> metadata262.setRemainingAir(air);
+            case "263" -> metadata263.setRemainingAir(air);
         }
     }
 
@@ -314,6 +328,7 @@ public class Metadata {
             case "12111" -> metadata12111.setItem(itemStack);
             case "2612" -> metadata2612.setItem(itemStack);
             case "262" -> metadata262.setItem(itemStack);
+            case "263" -> metadata263.setItem(itemStack);
         }
     }
 
@@ -335,6 +350,7 @@ public class Metadata {
             case "12111" -> metadata12111.setIsSmall(isSmall);
             case "2612" -> metadata2612.setIsSmall(isSmall);
             case "262" -> metadata262.setIsSmall(isSmall);
+            case "263" -> metadata263.setIsSmall(isSmall);
         }
     }
 
@@ -356,6 +372,7 @@ public class Metadata {
             case "12111" -> metadata12111.setHasArms(hasArms);
             case "2612" -> metadata2612.setHasArms(hasArms);
             case "262" -> metadata262.setHasArms(hasArms);
+            case "263" -> metadata263.setHasArms(hasArms);
         }
     }
 
@@ -377,6 +394,7 @@ public class Metadata {
             case "12111" -> metadata12111.setNoBase(hasNoBase);
             case "2612" -> metadata2612.setNoBase(hasNoBase);
             case "262" -> metadata262.setNoBase(hasNoBase);
+            case "263" -> metadata263.setNoBase(hasNoBase);
         }
     }
 
@@ -398,6 +416,7 @@ public class Metadata {
             case "12111" -> metadata12111.setIsMarker(isMarker);
             case "2612" -> metadata2612.setIsMarker(isMarker);
             case "262" -> metadata262.setIsMarker(isMarker);
+            case "263" -> metadata263.setIsMarker(isMarker);
         }
     }
 
@@ -421,6 +440,7 @@ public class Metadata {
             case "12111" -> metadata12111.setHeadRotation(x, y, z);
             case "2612" -> metadata2612.setHeadRotation(x, y, z);
             case "262" -> metadata262.setHeadRotation(x, y, z);
+            case "263" -> metadata263.setHeadRotation(x, y, z);
         }
     }
 
@@ -442,6 +462,7 @@ public class Metadata {
             case "12111" -> metadata12111.setHeadRotation(x, y, z);
             case "2612" -> metadata2612.setHeadRotation(x, y, z);
             case "262" -> metadata262.setHeadRotation(x, y, z);
+            case "263" -> metadata263.setHeadRotation(x, y, z);
         }
     }
 
@@ -463,6 +484,7 @@ public class Metadata {
             case "12111" -> metadata12111.setLeftArmRotation(x, y, z);
             case "2612" -> metadata2612.setLeftArmRotation(x, y, z);
             case "262" -> metadata262.setLeftArmRotation(x, y, z);
+            case "263" -> metadata263.setLeftArmRotation(x, y, z);
         }
     }
 
@@ -484,6 +506,7 @@ public class Metadata {
             case "12111" -> metadata12111.setRightArmRotation(x, y, z);
             case "2612" -> metadata2612.setRightArmRotation(x, y, z);
             case "262" -> metadata262.setRightArmRotation(x, y, z);
+            case "263" -> metadata263.setRightArmRotation(x, y, z);
         }
     }
 
@@ -505,6 +528,7 @@ public class Metadata {
             case "12111" -> metadata12111.setLeftLegRotation(x, y, z);
             case "2612" -> metadata2612.setLeftLegRotation(x, y, z);
             case "262" -> metadata262.setLeftLegRotation(x, y, z);
+            case "263" -> metadata263.setLeftLegRotation(x, y, z);
         }
     }
 
@@ -526,6 +550,7 @@ public class Metadata {
             case "12111" -> metadata12111.setRightLegRotation(x, y, z);
             case "2612" -> metadata2612.setRightLegRotation(x, y, z);
             case "262" -> metadata262.setRightLegRotation(x, y, z);
+            case "263" -> metadata263.setRightLegRotation(x, y, z);
         }
     }
 
@@ -547,6 +572,7 @@ public class Metadata {
             case "12111" -> metadata12111.setDisplayItem(item);
             case "2612" -> metadata2612.setDisplayItem(item);
             case "262" -> metadata262.setDisplayItem(item);
+            case "263" -> metadata263.setDisplayItem(item);
         }
     }
 
@@ -568,6 +594,7 @@ public class Metadata {
             case "12111" -> metadata12111.setDisplayBlock(blockData);
             case "2612" -> metadata2612.setDisplayBlock(blockData);
             case "262" -> metadata262.setDisplayBlock(blockData);
+            case "263" -> metadata263.setDisplayBlock(blockData);
         }
     }
 
@@ -589,6 +616,7 @@ public class Metadata {
             case "12111" -> metadata12111.setInterpolationDelay(delay);
             case "2612" -> metadata2612.setInterpolationDelay(delay);
             case "262" -> metadata262.setInterpolationDelay(delay);
+            case "263" -> metadata263.setInterpolationDelay(delay);
         }
     }
 
@@ -610,6 +638,7 @@ public class Metadata {
             case "12111" -> metadata12111.setTransformationDuration(duration);
             case "2612" -> metadata2612.setTransformationDuration(duration);
             case "262" -> metadata262.setTransformationDuration(duration);
+            case "263" -> metadata263.setTransformationDuration(duration);
         }
     }
 
@@ -631,6 +660,7 @@ public class Metadata {
             case "12111" -> metadata12111.setPosRotDuration(duration);
             case "2612" -> metadata2612.setPosRotDuration(duration);
             case "262" -> metadata262.setPosRotDuration(duration);
+            case "263" -> metadata263.setPosRotDuration(duration);
         }
     }
 
@@ -652,6 +682,7 @@ public class Metadata {
             case "12111" -> metadata12111.setTranslation(x, y, z);
             case "2612" -> metadata2612.setTranslation(x, y, z);
             case "262" -> metadata262.setTranslation(x, y, z);
+            case "263" -> metadata263.setTranslation(x, y, z);
         }
     }
 
@@ -673,6 +704,7 @@ public class Metadata {
             case "12111" -> metadata12111.setScale(x, y, z);
             case "2612" -> metadata2612.setScale(x, y, z);
             case "262" -> metadata262.setScale(x, y, z);
+            case "263" -> metadata263.setScale(x, y, z);
         }
     }
 
@@ -694,6 +726,7 @@ public class Metadata {
             case "12111" -> metadata12111.setRotationLeft(x, y, z, w);
             case "2612" -> metadata2612.setRotationLeft(x, y, z, w);
             case "262" -> metadata262.setRotationLeft(x, y, z, w);
+            case "263" -> metadata263.setRotationLeft(x, y, z, w);
         }
     }
 
@@ -715,6 +748,7 @@ public class Metadata {
             case "12111" -> metadata12111.setRotationRight(x, y, z, w);
             case "2612" -> metadata2612.setRotationRight(x, y, z, w);
             case "262" -> metadata262.setRotationRight(x, y, z, w);
+            case "263" -> metadata263.setRotationRight(x, y, z, w);
         }
     }
 
@@ -737,6 +771,7 @@ public class Metadata {
             case "12111" -> metadata12111.setBillboard(string);
             case "2612" -> metadata2612.setBillboard(string);
             case "262" -> metadata262.setBillboard(string);
+            case "263" -> metadata263.setBillboard(string);
         }
     }
 
@@ -758,6 +793,7 @@ public class Metadata {
             case "12111" -> metadata12111.setBrightness(blockLight, skyLight);
             case "2612" -> metadata2612.setBrightness(blockLight, skyLight);
             case "262" -> metadata262.setBrightness(blockLight, skyLight);
+            case "263" -> metadata263.setBrightness(blockLight, skyLight);
         }
     }
 
@@ -779,6 +815,7 @@ public class Metadata {
             case "12111" -> metadata12111.setViewRange(viewRange);
             case "2612" -> metadata2612.setViewRange(viewRange);
             case "262" -> metadata262.setViewRange(viewRange);
+            case "263" -> metadata263.setViewRange(viewRange);
         }
     }
 
@@ -800,6 +837,7 @@ public class Metadata {
             case "12111" -> metadata12111.setShadowRadius(shadowRadius);
             case "2612" -> metadata2612.setShadowRadius(shadowRadius);
             case "262" -> metadata262.setShadowRadius(shadowRadius);
+            case "263" -> metadata263.setShadowRadius(shadowRadius);
         }
     }
 
@@ -821,6 +859,7 @@ public class Metadata {
             case "12111" -> metadata12111.setShadowStrength(shadowStrength);
             case "2612" -> metadata2612.setShadowStrength(shadowStrength);
             case "262" -> metadata262.setShadowStrength(shadowStrength);
+            case "263" -> metadata263.setShadowStrength(shadowStrength);
         }
     }
 
@@ -842,6 +881,7 @@ public class Metadata {
             case "12111" -> metadata12111.setWidth(width);
             case "2612" -> metadata2612.setWidth(width);
             case "262" -> metadata262.setWidth(width);
+            case "263" -> metadata263.setWidth(width);
         }
     }
 
@@ -863,6 +903,7 @@ public class Metadata {
             case "12111" -> metadata12111.setHeight(height);
             case "2612" -> metadata2612.setHeight(height);
             case "262" -> metadata262.setHeight(height);
+            case "263" -> metadata263.setHeight(height);
         }
     }
 
@@ -884,6 +925,7 @@ public class Metadata {
             case "12111" -> metadata12111.setGlowOverride(glowOverride);
             case "2612" -> metadata2612.setGlowOverride(glowOverride);
             case "262" -> metadata262.setGlowOverride(glowOverride);
+            case "263" -> metadata263.setGlowOverride(glowOverride);
         }
     }
 
@@ -905,6 +947,7 @@ public class Metadata {
             case "12111" -> metadata12111.setText(component);
             case "2612" -> metadata2612.setText(component);
             case "262" -> metadata262.setText(component);
+            case "263" -> metadata263.setText(component);
         }
     }
 
@@ -930,6 +973,7 @@ public class Metadata {
             case "12111" -> metadata12111.setLineWidth(lineWidth);
             case "2612" -> metadata2612.setLineWidth(lineWidth);
             case "262" -> metadata262.setLineWidth(lineWidth);
+            case "263" -> metadata263.setLineWidth(lineWidth);
         }
     }
 
@@ -951,6 +995,7 @@ public class Metadata {
             case "12111" -> metadata12111.setBackground(a, r, g, b);
             case "2612" -> metadata2612.setBackground(a, r, g, b);
             case "262" -> metadata262.setBackground(a, r, g, b);
+            case "263" -> metadata263.setBackground(a, r, g, b);
         }
     }
 
@@ -972,6 +1017,7 @@ public class Metadata {
             case "12111" -> metadata12111.setTextOpacity(opacityByte);
             case "2612" -> metadata2612.setTextOpacity(opacityByte);
             case "262" -> metadata262.setTextOpacity(opacityByte);
+            case "263" -> metadata263.setTextOpacity(opacityByte);
         }
     }
 
@@ -995,6 +1041,7 @@ public class Metadata {
             case "12111" -> metadata12111.setShadow(hasShadow);
             case "2612" -> metadata2612.setShadow(hasShadow);
             case "262" -> metadata262.setShadow(hasShadow);
+            case "263" -> metadata263.setShadow(hasShadow);
         }
     }
 
@@ -1017,6 +1064,7 @@ public class Metadata {
             case "12111" -> metadata12111.setSeeThrough(seeThrough);
             case "2612" -> metadata2612.setSeeThrough(seeThrough);
             case "262" -> metadata262.setSeeThrough(seeThrough);
+            case "263" -> metadata263.setSeeThrough(seeThrough);
         }
     }
 
@@ -1038,6 +1086,7 @@ public class Metadata {
             case "12111" -> metadata12111.setDefaultBackground(hasDefaultBackground);
             case "2612" -> metadata2612.setDefaultBackground(hasDefaultBackground);
             case "262" -> metadata262.setDefaultBackground(hasDefaultBackground);
+            case "263" -> metadata263.setDefaultBackground(hasDefaultBackground);
         }
     }
 
@@ -1059,6 +1108,7 @@ public class Metadata {
             case "12111" -> metadata12111.setAlignment(alignment);
             case "2612" -> metadata2612.setAlignment(alignment);
             case "262" -> metadata262.setAlignment(alignment);
+            case "263" -> metadata263.setAlignment(alignment);
         }
     }
 
@@ -1080,6 +1130,7 @@ public class Metadata {
             case "12111" -> metadata12111.setInteractionWidth(width);
             case "2612" -> metadata2612.setInteractionWidth(width);
             case "262" -> metadata262.setInteractionWidth(width);
+            case "263" -> metadata263.setInteractionWidth(width);
         }
     }
 
@@ -1101,6 +1152,7 @@ public class Metadata {
             case "12111" -> metadata12111.setInteractionHeight(height);
             case "2612" -> metadata2612.setInteractionHeight(height);
             case "262" -> metadata262.setInteractionHeight(height);
+            case "263" -> metadata263.setInteractionHeight(height);
         }
     }
 
@@ -1122,6 +1174,7 @@ public class Metadata {
             case "12111" -> metadata12111.build();
             case "2612" -> metadata2612.build();
             case "262" -> metadata262.build();
+            case "263" -> metadata263.build();
             default -> null;
         };
     }

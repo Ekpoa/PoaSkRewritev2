@@ -22,6 +22,7 @@ public class TeleportPacket {
             case "12111" -> TeleportPacket12111.teleportPacket(id, x, y, z, yaw, pitch, onGround);
             case "2612" -> TeleportPacket2612.teleportPacket(id, x, y, z, yaw, pitch, onGround);
             case "262" -> TeleportPacket262.teleportPacket(id, x, y, z, yaw, pitch, onGround);
+            case "263" -> TeleportPacket263.teleportPacket(id, x, y, z, yaw, pitch, onGround);
             default -> null;
         };
     }

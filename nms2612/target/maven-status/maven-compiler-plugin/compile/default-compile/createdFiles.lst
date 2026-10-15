@@ -7,6 +7,7 @@ poa\packets\ItemCooldown2612.class
 poa\packets\SendPacket2612.class
 poa\packets\HeadRotPacket2612.class
 poa\util\GetPose2612.class
+poa\util\RefreshPlayer2612.class
 poa\packets\packetListener\events\AllPacketEvent2612.class
 poa\packets\packetListener\events\ChunkDataPacketEvent2612$FakeBlock.class
 poa\packets\packetListener\PacketHandler2612.class
@@ -31,6 +32,7 @@ poa\packets\AttributePacket2612.class
 poa\packets\CameraPacket2612.class
 poa\ChangeIP2612.class
 poa\blocks\Biomes2612$ChunkWork.class
+poa\packets\ChangeVision2612.class
 poa\packets\packetListener\events\BlockUpdateEvent2612.class
 poa\util\EntityFromID2612.class
 poa\util\EntityTypeFromString2612.class

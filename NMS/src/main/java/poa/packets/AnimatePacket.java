@@ -22,6 +22,7 @@ public class AnimatePacket {
             case "12111" -> AnimationPacket12111.packet(id, animation);
             case "2612" -> AnimationPacket2612.packet(id, animation);
             case "262" -> AnimationPacket262.packet(id, animation);
+            case "263" -> AnimationPacket263.packet(id, animation);
             default -> null;
         };
     }

@@ -26,6 +26,7 @@ public class SetEquipmentPacket {
             case "12111" -> SetEquipmentPacket12111.packet(id, slot, item);
             case "2612" -> SetEquipmentPacket2612.packet(id, slot, item);
             case "262" -> SetEquipmentPacket262.packet(id, slot, item);
+            case "263" -> SetEquipmentPacket263.packet(id, slot, item);
             default -> null;
         };
 

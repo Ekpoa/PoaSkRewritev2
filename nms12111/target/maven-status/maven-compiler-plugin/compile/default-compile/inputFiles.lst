@@ -5,6 +5,7 @@ C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\guardian\Guard
 C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\packets\AnimationPacket12111.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\packets\AttributePacket12111.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\packets\CameraPacket12111.java
+C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\packets\ChangeVision12111.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\packets\FakeDeathAnimation12111.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\packets\FakeEntity12111.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\packets\FakePlayer12111.java
@@ -39,3 +40,4 @@ C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\util\GetBlockI
 C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\util\GetPose12111.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\util\Messages12111.java
 C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\util\PoaPlugin12111.java
+C:\Users\alex\Documents\PoaSkRewritev2\nms12111\src\main\java\poa\util\RefreshPlayer12111.java

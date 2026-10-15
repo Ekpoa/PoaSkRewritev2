@@ -1,7 +1,7 @@
 package poa.packets.listener;
 
+import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
-import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.event.player.PlayerLoginEvent;
 import poa.packets.packetListener.*;
 import poa.util.BukkitVersion;
@@ -12,6 +12,7 @@ import java.util.Map;
 public class PacketInjector {
     private static final Map<Player, PacketInjector2612> playerPacketStuffMap2612 = new HashMap<>();
     private static final Map<Player, PacketInjector262> playerPacketStuffMap262 = new HashMap<>();
+    private static final Map<Player, PacketInjector263> playerPacketStuffMap263 = new HashMap<>();
     private static final Map<Player, PacketInjector12111> playerPacketStuffMap12111 = new HashMap<>();
     private static final Map<Player, PacketInjector12110> playerPacketStuffMap12110 = new HashMap<>();
     private static final Map<Player, PacketInjector1219> playerPacketStuffMap1219 = new HashMap<>();
@@ -29,6 +30,7 @@ public class PacketInjector {
 
 
     public static void inject(Player player, String id){
+        unInject(player);
         switch (BukkitVersion.getBukkitVersion()) {
             case "1204" -> {
                 PacketInjector1204 packetInjector = new PacketInjector1204(player, id);
@@ -105,10 +107,16 @@ public class PacketInjector {
                 packetInjector.inject(player);
                 playerPacketStuffMap262.put(player, packetInjector);
             }
+            case "263" -> {
+                PacketInjector263 packetInjector = new PacketInjector263(player, id);
+                packetInjector.inject(player);
+                playerPacketStuffMap263.put(player, packetInjector);
+            }
         }
     }
 
     public static void inject(PlayerLoginEvent e, String id){
+        unInject(e.getPlayer());
         switch (BukkitVersion.getBukkitVersion()){
             case "1202" -> {
                 final Player player = e.getPlayer();
@@ -122,71 +130,115 @@ public class PacketInjector {
     public static void unInject(Player player){
         switch (BukkitVersion.getBukkitVersion()){
             case "2612" -> {
-                playerPacketStuffMap2612.get(player).uninjectPlayer();
-                playerPacketStuffMap2612.remove(player);
+                var injector = playerPacketStuffMap2612.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "262" -> {
-                playerPacketStuffMap262.get(player).uninjectPlayer();
-                playerPacketStuffMap262.remove(player);
+                var injector = playerPacketStuffMap262.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
+            }
+            case "263" -> {
+                var injector = playerPacketStuffMap263.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "12111" -> {
-                playerPacketStuffMap12111.get(player).uninjectPlayer();
-                playerPacketStuffMap12111.remove(player);
+                var injector = playerPacketStuffMap12111.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "12110" -> {
-                playerPacketStuffMap12110.get(player).uninjectPlayer();
-                playerPacketStuffMap12110.remove(player);
+                var injector = playerPacketStuffMap12110.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "1219" -> {
-                playerPacketStuffMap1219.get(player).uninjectPlayer();
-                playerPacketStuffMap1219.remove(player);
+                var injector = playerPacketStuffMap1219.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "1218" -> {
-                playerPacketStuffMap1218.get(player).uninjectPlayer();
-                playerPacketStuffMap1218.remove(player);
+                var injector = playerPacketStuffMap1218.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "1217" -> {
-                playerPacketStuffMap1217.get(player).uninjectPlayer();
-                playerPacketStuffMap1217.remove(player);
+                var injector = playerPacketStuffMap1217.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "1216" -> {
-                playerPacketStuffMap1216.get(player).uninjectPlayer();
-                playerPacketStuffMap1216.remove(player);
+                var injector = playerPacketStuffMap1216.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "1215" -> {
-                playerPacketStuffMap1215.get(player).uninjectPlayer();
-                playerPacketStuffMap1215.remove(player);
+                var injector = playerPacketStuffMap1215.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "1214" -> {
-                playerPacketStuffMap1214.get(player).uninjectPlayer();
-                playerPacketStuffMap1214.remove(player);
+                var injector = playerPacketStuffMap1214.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "1213" -> {
-                playerPacketStuffMap1213.get(player).uninjectPlayer();
-                playerPacketStuffMap1213.remove(player);
+                var injector = playerPacketStuffMap1213.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "1211" -> {
-                playerPacketStuffMap1211.get(player).uninjectPlayer();
-                playerPacketStuffMap1211.remove(player);
+                var injector = playerPacketStuffMap1211.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "121" -> {
-                playerPacketStuffMap121.get(player).uninjectPlayer();
-                playerPacketStuffMap121.remove(player);
+                var injector = playerPacketStuffMap121.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "1206" -> {
-                playerPacketStuffMap1206.get(player).uninjectPlayer();
-                playerPacketStuffMap1206.remove(player);
+                var injector = playerPacketStuffMap1206.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "1204" -> {
-                playerPacketStuffMap1204.get(player).uninjectPlayer();
-                playerPacketStuffMap1204.remove(player);
+                var injector = playerPacketStuffMap1204.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
             case "1202" -> {
-                playerPacketStuffMap1202.get(player).uninjectPlayer();
-                playerPacketStuffMap1202.remove(player);
+                var injector = playerPacketStuffMap1202.remove(player);
+                if (injector != null) {
+                    injector.uninjectPlayer();
+                }
             }
         }
     }
 
+
+    public static void unInjectAll() {
+        for (Player player : Bukkit.getOnlinePlayers()) {
+            unInject(player);
+        }
+    }
 
 }

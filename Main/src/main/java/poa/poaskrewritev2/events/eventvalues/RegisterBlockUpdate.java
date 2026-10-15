@@ -430,6 +430,32 @@ public class RegisterBlockUpdate {
                     }
                 }, EventValues.TIME_NOW);
             }
+            case "263" -> {
+                EventValues.registerEventValue(BlockUpdateEvent263.class, Location.class, new Getter<>() {
+                    @Override
+                    public Location get(BlockUpdateEvent263 event) {
+                        return event.getLocation().toCenterLocation();
+                    }
+                }, EventValues.TIME_NOW);
+                EventValues.registerEventValue(BlockUpdateEvent263.class, Material.class, new Getter<>() {
+                    @Override
+                    public Material get(BlockUpdateEvent263 event) {
+                        return event.getMaterial();
+                    }
+                }, EventValues.TIME_NOW);
+                EventValues.registerEventValue(BlockUpdateEvent263.class, BlockData.class, new Getter<>() {
+                    @Override
+                    public BlockData get(BlockUpdateEvent263 event) {
+                        return event.getBlockData();
+                    }
+                }, EventValues.TIME_NOW);
+                EventValues.registerEventValue(BlockUpdateEvent263.class, Block.class, new Getter<>() {
+                    @Override
+                    public Block get(BlockUpdateEvent263 event) {
+                        return event.getOriginalBlock();
+                    }
+                }, EventValues.TIME_NOW);
+            }
 
         }
     }

@@ -188,6 +188,20 @@ public class RegisterAllPacket {
                     }
                 }, EventValues.TIME_NOW);
             }
+            case "263" -> {
+                EventValues.registerEventValue(AllPacketEvent263.class, Boolean.class, new Getter<>() {
+                    @Override
+                    public Boolean get(AllPacketEvent263 event) {
+                        return event.isClientbound();
+                    }
+                }, EventValues.TIME_NOW);
+                EventValues.registerEventValue(AllPacketEvent263.class, Object.class, new Getter<>() {
+                    @Override
+                    public Object get(AllPacketEvent263 event) {
+                        return event.getPacket();
+                    }
+                }, EventValues.TIME_NOW);
+            }
 
         }
     }

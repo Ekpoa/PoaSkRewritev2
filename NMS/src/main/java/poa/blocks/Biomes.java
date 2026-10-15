@@ -23,6 +23,7 @@ public class Biomes {
             case "12111" -> Biomes12111.sendBiomeBetweenAsync(plugin, players, loc1, loc2, biome);
             case "2612" -> Biomes2612.sendBiomeBetweenAsync(plugin, players, loc1, loc2, biome);
             case "262" -> Biomes262.sendBiomeBetweenAsync(plugin, players, loc1, loc2, biome);
+            case "263" -> Biomes263.sendBiomeBetweenAsync(plugin, players, loc1, loc2, biome);
             default -> plugin.getLogger().log(Level.WARNING, "Fake biomes is only for 1.21.3 +");
         }
     }

@@ -122,6 +122,10 @@
             <groupId>poa</groupId>
             <artifactId>nms262</artifactId>
         </dependency>
+        <dependency>
+            <groupId>poa</groupId>
+            <artifactId>nms263</artifactId>
+        </dependency>
     </dependencies>
 
 </project>

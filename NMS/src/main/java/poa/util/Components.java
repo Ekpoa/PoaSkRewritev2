@@ -30,6 +30,7 @@ public class Components {
             case "12111" -> Components12111.component(nmsComponent);
             case "2612" -> Components2612.component(nmsComponent);
             case "262" -> Components262.component(nmsComponent);
+            case "263" -> Components263.component(nmsComponent);
             default -> null;
         };
     }
@@ -52,6 +53,7 @@ public class Components {
             case "12111" -> Components12111.nmsComponent(component);
             case "2612" -> Components2612.nmsComponent(component);
             case "262" -> Components262.nmsComponent(component);
+            case "263" -> Components263.nmsComponent(component);
             default -> null;
         };
     }

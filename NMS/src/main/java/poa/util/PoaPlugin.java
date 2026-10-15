@@ -4,7 +4,14 @@ import org.bukkit.plugin.Plugin;
 
 public class PoaPlugin {
 
+    private static Plugin plugin;
+
+    public static Plugin getPlugin() {
+        return plugin;
+    }
+
     public static void setPlugin(Plugin plugin){
+        PoaPlugin.plugin = plugin;
          switch (BukkitVersion.getBukkitVersion()){
              case "121" -> PoaPlugin121.setPlugin(plugin);
              case "1211" -> PoaPlugin1211.setPlugin(plugin);
@@ -19,6 +26,7 @@ public class PoaPlugin {
              case "12111" -> PoaPlugin12111.setPlugin(plugin);
              case "2612" -> PoaPlugin2612.setPlugin(plugin);
              case "262" -> PoaPlugin262.setPlugin(plugin);
+             case "263" -> PoaPlugin263.setPlugin(plugin);
         }
     }
 

@@ -33,7 +33,7 @@ public class Metadata1213 {
             entityMetadata.setName(name);
         entityMetadata.setNameVisible(nameVisible);
         entityMetadata.setSilent(silent);
-        entityMetadata.setGravity(!gravity); //cos packet is "has no gravity"
+        entityMetadata.setGravity(gravity); //cos packet is "has no gravity"
         entityMetadata.setPose(pose);
         return entityMetadata.build();
     }

@@ -90,7 +90,7 @@ public class PacketHandler1214 extends ChannelDuplexHandler {
 
         } catch (Exception e) {
             e.printStackTrace();
-            super.channelRead(ctx, msg);
+            
         }
 
 
@@ -127,8 +127,10 @@ public class PacketHandler1214 extends ChannelDuplexHandler {
                 final AllPacketEvent1214 allPacketEvent = new AllPacketEvent1214(player, true);
                 allPacketEvent.setPacket(packet);
                 pluginManager.callEvent(allPacketEvent);
-                if (allPacketEvent.isCancelled())
+                if (allPacketEvent.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
             }
 
 
@@ -236,11 +238,11 @@ public class PacketHandler1214 extends ChannelDuplexHandler {
                 particleEvent.setWorld(player.getWorld());
                 particleEvent.setX(particlesPacket.getX());
                 particleEvent.setY(particlesPacket.getY());
-                particleEvent.setY(particlesPacket.getY());
+                particleEvent.setZ(particlesPacket.getZ());
 
                 particleEvent.setXOffset(particlesPacket.getXDist());
                 particleEvent.setYOffset(particlesPacket.getYDist());
-                particleEvent.setYOffset(particlesPacket.getYDist());
+                particleEvent.setZOffset(particlesPacket.getZDist());
 
                 particleEvent.setMaxSpeed(particlesPacket.getMaxSpeed());
 
@@ -248,8 +250,10 @@ public class PacketHandler1214 extends ChannelDuplexHandler {
                 pluginManager.callEvent(particleEvent);
 
 
-                if (particleEvent.isCancelled())
+                if (particleEvent.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
             } else if (packet instanceof ClientboundSystemChatPacket chatPacket) {
                 final Component component = Components1214.componentActual(chatPacket.content());
 
@@ -262,8 +266,10 @@ public class PacketHandler1214 extends ChannelDuplexHandler {
 
                 pluginManager.callEvent(chatPacketEvent1206);
 
-                if (chatPacketEvent1206.isCancelled())
+                if (chatPacketEvent1206.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
             } else if (packet instanceof ClientboundPlayerChatPacket chatPacket) {
                 String message;
                 if (chatPacket.unsignedContent() != null)
@@ -280,8 +286,10 @@ public class PacketHandler1214 extends ChannelDuplexHandler {
 
                 pluginManager.callEvent(playerChatPacketEvent121);
 
-                if (playerChatPacketEvent121.isCancelled())
+                if (playerChatPacketEvent121.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
 
             } else if (packet instanceof ClientboundBlockUpdatePacket blockUpdatePacket) {
                 final BlockUpdateEvent1214 blockUpdateEvent1214 = new BlockUpdateEvent1214(player, true);
@@ -296,8 +304,10 @@ public class PacketHandler1214 extends ChannelDuplexHandler {
                 blockUpdateEvent1214.setOriginalBlock(blockUpdateEvent1214.getLocation().getBlock());
 
                 pluginManager.callEvent(blockUpdateEvent1214);
-                if (blockUpdateEvent1214.isCancelled())
+                if (blockUpdateEvent1214.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
 
                 if (blockUpdateEvent1214.getBlockData() != blockData) {
                     ClientboundBlockUpdatePacket newPacket = new ClientboundBlockUpdatePacket(pos, ((CraftBlockData) blockUpdateEvent1214.getBlockData()).getState());
@@ -318,8 +328,10 @@ public class PacketHandler1214 extends ChannelDuplexHandler {
                 soundEvent1214.setSource(soundPacket.getSource().getName());
                 pluginManager.callEvent(soundEvent1214);
 
-                if(soundEvent1214.isCancelled())
+                if (soundEvent1214.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
 
             }
             else if(packet instanceof ClientboundSoundEntityPacket soundPacket){
@@ -332,8 +344,10 @@ public class PacketHandler1214 extends ChannelDuplexHandler {
                 soundEvent1214.setSource(soundPacket.getSource().getName());
                 pluginManager.callEvent(soundEvent1214);
 
-                if(soundEvent1214.isCancelled())
+                if (soundEvent1214.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
             }
             else if (packet instanceof ClientboundLevelChunkWithLightPacket chunkPacket) {
                 final int chunkX = chunkPacket.getX();
@@ -345,6 +359,7 @@ public class PacketHandler1214 extends ChannelDuplexHandler {
                 pluginManager.callEvent(event);
 
                 if (event.isCancelled()) {
+                    promise.trySuccess();
                     return;
                 }
 

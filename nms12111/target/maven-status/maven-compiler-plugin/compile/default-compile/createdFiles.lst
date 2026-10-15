@@ -1,7 +1,9 @@
 poa\blocks\Biomes12111$ChunkWork.class
 poa\blocks\Biomes12111.class
+poa\util\RefreshPlayer12111.class
 poa\packets\packetListener\events\PlayerChatPacketEvent12111.class
 poa\util\EntityTypeFromString12111.class
+poa\packets\ChangeVision12111.class
 poa\util\GetBlockId12111.class
 poa\packets\packetListener\events\BlockUpdateEvent12111.class
 poa\packets\FakeDeathAnimation12111.class

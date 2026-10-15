@@ -17,7 +17,7 @@ public class HeadRotPacket1204 {
         FriendlyByteBuf buf = new FriendlyByteBuf(Unpooled.buffer());
 
         buf.writeVarInt(id);
-        buf.writeByte(yRot * 255 / 360);
+        buf.writeByte((int) (yRot * 256.0F / 360.0F));
 
         return new ClientboundRotateHeadPacket(buf);
 

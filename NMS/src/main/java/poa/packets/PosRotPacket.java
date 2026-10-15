@@ -25,6 +25,7 @@ public class PosRotPacket {
             case "12111" -> PosRotPacket12111.posPacket(id, deltaX, deltaY, deltaZ);
             case "2612" -> PosRotPacket2612.posPacket(id, deltaX, deltaY, deltaZ);
             case "262" -> PosRotPacket262.posPacket(id, deltaX, deltaY, deltaZ);
+            case "263" -> PosRotPacket263.posPacket(id, deltaX, deltaY, deltaZ);
             default -> null;
         };
     }
@@ -48,6 +49,7 @@ public class PosRotPacket {
             case "12111" -> PosRotPacket12111.rotPacket(id, yaw, pitch);
             case "2612" -> PosRotPacket2612.rotPacket(id, yaw, pitch);
             case "262" -> PosRotPacket262.rotPacket(id, yaw, pitch);
+            case "263" -> PosRotPacket263.rotPacket(id, yaw, pitch);
             default -> null;
         };
     }

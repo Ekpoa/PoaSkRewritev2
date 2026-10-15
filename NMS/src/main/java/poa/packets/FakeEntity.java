@@ -28,6 +28,7 @@ public class FakeEntity {
             case "12111" -> FakeEntity12111.fakeEntityPacket(id, location, type, data);
             case "2612" -> FakeEntity2612.fakeEntityPacket(id, location, type, data);
             case "262" -> FakeEntity262.fakeEntityPacket(id, location, type, data);
+            case "263" -> FakeEntity263.fakeEntityPacket(id, location, type, data);
             default -> null;
         };
     }
@@ -54,6 +55,7 @@ public class FakeEntity {
             case "12111" -> FakeEntity12111.removeFakeEntityPacket(idList);
             case "2612" -> FakeEntity2612.removeFakeEntityPacket(idList);
             case "262" -> FakeEntity262.removeFakeEntityPacket(idList);
+            case "263" -> FakeEntity263.removeFakeEntityPacket(idList);
             default -> null;
         };
     }

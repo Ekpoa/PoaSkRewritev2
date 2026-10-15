@@ -26,6 +26,7 @@ public class HeadRotPacket {
             case "12111" -> HeadRotPacket12111.packet(id, yRot);
             case "2612" -> HeadRotPacket2612.packet(id, yRot);
             case "262" -> HeadRotPacket262.packet(id, yRot);
+            case "263" -> HeadRotPacket263.packet(id, yRot);
             default -> null;
         };
 

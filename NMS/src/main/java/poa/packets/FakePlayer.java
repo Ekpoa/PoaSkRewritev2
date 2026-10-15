@@ -31,6 +31,7 @@ public class FakePlayer {
             case "12111" -> FakePlayer12111.spawnFakePlayer(sendTo, name, skinName, loc, listed, latency, id, uuid);
             case "2612" -> FakePlayer2612.spawnFakePlayer(sendTo, name, skinName, loc, listed, latency, id, uuid);
             case "262" -> FakePlayer262.spawnFakePlayer(sendTo, name, skinName, loc, listed, latency, id, uuid);
+            case "263" -> FakePlayer263.spawnFakePlayer(sendTo, name, skinName, loc, listed, latency, id, uuid);
         }
     }
 
@@ -76,6 +77,8 @@ public class FakePlayer {
                     FakePlayer2612.spawnFakePlayer(sendTo, name, texture, signature, loc, listed, latency, id, uuid, skinModel);
             case "262" ->
                     FakePlayer262.spawnFakePlayer(sendTo, name, texture, signature, loc, listed, latency, id, uuid, skinModel);
+            case "263" ->
+                    FakePlayer263.spawnFakePlayer(sendTo, name, texture, signature, loc, listed, latency, id, uuid, skinModel);
         }
     }
 
@@ -97,6 +100,7 @@ public class FakePlayer {
             case "12111" -> FakePlayer12111.removeFakePlayerPacket(sendTo, uuids, ids);
             case "2612" -> FakePlayer2612.removeFakePlayerPacket(sendTo, uuids, ids);
             case "262" -> FakePlayer262.removeFakePlayerPacket(sendTo, uuids, ids);
+            case "263" -> FakePlayer263.removeFakePlayerPacket(sendTo, uuids, ids);
         }
     }
 

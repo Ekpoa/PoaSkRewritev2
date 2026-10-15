@@ -43,6 +43,8 @@ public class SkAllPacketEvent extends SkriptEvent {
                     Skript.registerEvent("every packet", SkAllPacketEvent.class, AllPacketEvent2612.class, "every packet");
             case "262" ->
                     Skript.registerEvent("every packet", SkAllPacketEvent.class, AllPacketEvent262.class, "every packet");
+            case "263" ->
+                    Skript.registerEvent("every packet", SkAllPacketEvent.class, AllPacketEvent263.class, "every packet");
 
         }
         RegisterAllPacket.registerValues();

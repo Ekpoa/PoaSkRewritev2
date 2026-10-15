@@ -12,7 +12,7 @@ public class PosRotPacket1213 {
 
 
     public static Object rotPacket(int id, int yaw, int pitch){
-        return new ClientboundMoveEntityPacket.Rot(id, (byte) (yaw * 255F / 360F), (byte) (pitch * 255F / 360F), true);
+        return new ClientboundMoveEntityPacket.Rot(id, (byte) (yaw * 256F / 360F), (byte) (pitch * 256F / 360F), true);
     }
 
 }

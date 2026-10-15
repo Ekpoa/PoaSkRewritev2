@@ -26,6 +26,7 @@ public class GetBlockId {
             case "12111" -> GetBlockId12111.blockId(blockData);
             case "2612" -> GetBlockId2612.blockId(blockData);
             case "262" -> GetBlockId262.blockId(blockData);
+            case "263" -> GetBlockId263.blockId(blockData);
             default -> 0;
         };
     }

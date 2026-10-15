@@ -53,7 +53,7 @@ public class RegisterChat {
 
 
             case "1204" -> {
-                Skript.registerEvent("System Chat Packet", SimpleEvent.class, SystemChatPacketEvent1202.class,
+                Skript.registerEvent("System Chat Packet", SimpleEvent.class, SystemChatPacketEvent1204.class,
                         "system chat packet");
 
                 EventValues.registerEventValue(SystemChatPacketEvent1204.class, String.class, new Getter<>() {
@@ -602,6 +602,41 @@ public class RegisterChat {
                 EventValues.registerEventValue(PlayerChatPacketEvent262.class, UUID.class, new Getter<>() {
                     @Override
                     public UUID get(PlayerChatPacketEvent262 event) {
+                        return event.getSender();
+                    }
+                }, EventValues.TIME_NOW);
+            }
+            case "263" -> {
+                Skript.registerEvent("System Chat Packet", SimpleEvent.class, SystemChatPacketEvent263.class,
+                        "system chat packet");
+
+                EventValues.registerEventValue(SystemChatPacketEvent263.class, String.class, new Getter<>() {
+                    @Override
+                    public String get(SystemChatPacketEvent263 event) {
+                        return event.getString();
+                    }
+                }, EventValues.TIME_NOW);
+
+                EventValues.registerEventValue(SystemChatPacketEvent263.class, Boolean.class, new Getter<>() {
+                    @Override
+                    public Boolean get(SystemChatPacketEvent263 event) {
+                        return event.isOverlay();
+                    }
+                }, EventValues.TIME_NOW);
+
+                Skript.registerEvent("Player Chat Packet", SimpleEvent.class, PlayerChatPacketEvent263.class,
+                        "player chat packet");
+
+                EventValues.registerEventValue(PlayerChatPacketEvent263.class, String.class, new Getter<>() {
+                    @Override
+                    public String get(PlayerChatPacketEvent263 event) {
+                        return event.getString();
+                    }
+                }, EventValues.TIME_NOW);
+
+                EventValues.registerEventValue(PlayerChatPacketEvent263.class, UUID.class, new Getter<>() {
+                    @Override
+                    public UUID get(PlayerChatPacketEvent263 event) {
                         return event.getSender();
                     }
                 }, EventValues.TIME_NOW);

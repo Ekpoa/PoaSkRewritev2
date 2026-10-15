@@ -10,7 +10,7 @@ import org.bukkit.Location;
 import org.bukkit.block.data.BlockData;
 import org.bukkit.event.Event;
 import org.jetbrains.annotations.Nullable;
-import poa.packets.packetListener.events.ChunkDataPacketEvent12110;
+import poa.poaskrewritev2.util.ChunkPacketAccess;
 import poa.poaskrewritev2.PoaSkRewritev2;
 
 import java.util.logging.Level;
@@ -41,22 +41,24 @@ public class EffFakeBlockPacketForChunk extends Effect {
 
     @Override
     protected void execute(Event e) {
-        if (!(e instanceof ChunkDataPacketEvent12110 event)) {
-            Bukkit.broadcastMessage("as");
+        final Location location = locationExpression.getSingle(e);
+        final BlockData data = blockDataExpression.getSingle(e);
+        if (location == null || data == null) {
             return;
         }
 
-        final Location location = locationExpression.getSingle(e);
+        final ChunkPacketAccess access = ChunkPacketAccess.forEvent(e).orElse(null);
+        if (access == null) {
+            Skript.error("Fake block packet can only be used inside a chunk data packet event.");
+            return;
+        }
 
-        int
-                x = location.getBlockX(),
-                y = location.getBlockY(),
-                z = location.getBlockZ();
+        int x = location.getBlockX();
+        int y = location.getBlockY();
+        int z = location.getBlockZ();
 
-        BlockData data = blockDataExpression.getSingle(e);
-
-        int chunkX = event.getChunkX();
-        int chunkZ = event.getChunkZ();
+        int chunkX = access.chunkX(e);
+        int chunkZ = access.chunkZ(e);
 
         int coordChunkX = x >> 4;
         int coordChunkZ = z >> 4;
@@ -70,7 +72,7 @@ public class EffFakeBlockPacketForChunk extends Effect {
             return;
         }
 
-        event.addFakeBlock(x, y, z, data);
+        access.addFakeBlock(e, x, y, z, data);
     }
 
     @Override

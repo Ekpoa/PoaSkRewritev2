@@ -11,7 +11,7 @@ import org.bukkit.event.Event;
 import org.bukkit.event.Listener;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
-import poa.packets.AttributePacket121;
+import poa.packets.AttributePacket;
 import poa.packets.FakeDeathAnimation;
 import poa.packets.Metadata;
 import poa.packets.SendPacket;
@@ -56,7 +56,11 @@ public class EffFakeScale extends Effect {
         int id = idNum.intValue();
         double scale = size.getSingle(event).doubleValue();
 
-        Object packet = AttributePacket121.packet(id, "generic_scale", scale);
+        String attribute = switch (BukkitVersion.getBukkitVersion()) {
+            case "1206", "121", "1211" -> "generic_scale";
+            default -> "scale";
+        };
+        Object packet = AttributePacket.packet(id, attribute, scale);
 
         for (Player player : this.players.getArray(event)) {
             SendPacket.sendPacket(player, packet);

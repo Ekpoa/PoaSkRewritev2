@@ -24,6 +24,7 @@ public class StartAutoSpinAttack {
             case "12111" -> StartAutoSpinAttack12111.startSpinAttack(player, ticks);
             case "2612" -> StartAutoSpinAttack2612.startSpinAttack(player, ticks);
             case "262" -> StartAutoSpinAttack262.startSpinAttack(player, ticks);
+            case "263" -> StartAutoSpinAttack263.startSpinAttack(player, ticks);
         }
     }
 

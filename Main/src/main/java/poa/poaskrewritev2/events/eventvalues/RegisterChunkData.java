@@ -101,6 +101,14 @@ public class RegisterChunkData {
                     }
                 }, EventValues.TIME_NOW);
             }
+            case "263" -> {
+                EventValues.registerEventValue(ChunkDataPacketEvent263.class, Chunk.class, new Getter<>() {
+                    @Override
+                    public Chunk get(ChunkDataPacketEvent263 event) {
+                        return event.getWorld().getChunkAt(event.getChunkX(), event.getChunkZ());
+                    }
+                }, EventValues.TIME_NOW);
+            }
         }
 
     }

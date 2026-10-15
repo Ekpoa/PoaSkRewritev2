@@ -368,6 +368,35 @@ public class RegisterPlayerAction {
                     }
                 }, EventValues.TIME_NOW);
             }
+            case "263" -> {
+                EventValues.registerEventValue(PlayerActionEvent263.class, Location.class, new Getter<>() {
+                    @Override
+                    public Location get(PlayerActionEvent263 event) {
+                        return event.getLocation();
+                    }
+                }, EventValues.TIME_NOW);
+
+                EventValues.registerEventValue(PlayerActionEvent263.class, Integer.class, new Getter<>() {
+                    @Override
+                    public Integer get(PlayerActionEvent263 event) {
+                        return event.getSequence();
+                    }
+                }, EventValues.TIME_NOW);
+
+                EventValues.registerEventValue(PlayerActionEvent263.class, String.class, new Getter<>() {
+                    @Override
+                    public String get(PlayerActionEvent263 event) {
+                        return event.getActionString();
+                    }
+                }, EventValues.TIME_NOW);
+
+                EventValues.registerEventValue(PlayerActionEvent263.class, Block.class, new Getter<>() {
+                    @Override
+                    public Block get(PlayerActionEvent263 event) {
+                        return event.getBlock();
+                    }
+                }, EventValues.TIME_NOW);
+            }
 
         }
 

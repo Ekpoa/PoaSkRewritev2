@@ -23,6 +23,7 @@ public class getEntityFromID {
             case "12111" -> EntityFromID12111.getEntityFromId(id);
             case "2612" -> EntityFromID2612.getEntityFromId(id);
             case "262" -> EntityFromID262.getEntityFromId(id);
+            case "263" -> EntityFromID263.getEntityFromId(id);
             default -> null;
         };
     }

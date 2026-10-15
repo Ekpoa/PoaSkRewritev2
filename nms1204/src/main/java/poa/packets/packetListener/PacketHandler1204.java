@@ -66,7 +66,7 @@ public class PacketHandler1204 extends ChannelDuplexHandler {
 
         } catch (Exception e) {
             e.printStackTrace();
-            super.channelRead(ctx, msg);
+            
         }
 
 
@@ -216,11 +216,11 @@ public class PacketHandler1204 extends ChannelDuplexHandler {
                 particleEvent.setWorld(player.getWorld());
                 particleEvent.setX(particlesPacket.getX());
                 particleEvent.setY(particlesPacket.getY());
-                particleEvent.setY(particlesPacket.getY());
+                particleEvent.setZ(particlesPacket.getZ());
 
                 particleEvent.setXOffset(particlesPacket.getXDist());
                 particleEvent.setYOffset(particlesPacket.getYDist());
-                particleEvent.setYOffset(particlesPacket.getYDist());
+                particleEvent.setZOffset(particlesPacket.getZDist());
 
                 particleEvent.setMaxSpeed(particlesPacket.getMaxSpeed());
 
@@ -228,8 +228,10 @@ public class PacketHandler1204 extends ChannelDuplexHandler {
                 pluginManager.callEvent(particleEvent);
 
 
-                if (particleEvent.isCancelled())
+                if (particleEvent.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
             } else if (packet instanceof ClientboundSystemChatPacket chatPacket) {
                 final Component component = Components1204.componentActual(chatPacket.content());
 
@@ -242,8 +244,10 @@ public class PacketHandler1204 extends ChannelDuplexHandler {
 
                 pluginManager.callEvent(systemChatPacketEvent1204);
 
-                if (systemChatPacketEvent1204.isCancelled())
+                if (systemChatPacketEvent1204.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
             } else if (packet instanceof ClientboundPlayerChatPacket chatPacket) {
                 String message;
                 if (chatPacket.unsignedContent() != null)
@@ -260,8 +264,10 @@ public class PacketHandler1204 extends ChannelDuplexHandler {
 
                 pluginManager.callEvent(playerChatPacketEvent1206);
 
-                if (playerChatPacketEvent1206.isCancelled())
+                if (playerChatPacketEvent1206.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
 
             } else if (packet instanceof ClientboundBlockUpdatePacket blockUpdatePacket) {
                 final BlockUpdateEvent1204 blockUpdateEvent1204 = new BlockUpdateEvent1204(player, true);
@@ -275,8 +281,10 @@ public class PacketHandler1204 extends ChannelDuplexHandler {
                 blockUpdateEvent1204.setOriginalBlock(blockUpdateEvent1204.getLocation().getBlock());
                 blockUpdateEvent1204.setMaterial(blockUpdatePacket.getBlockState().getBukkitMaterial());
                 pluginManager.callEvent(blockUpdateEvent1204);
-                if (blockUpdateEvent1204.isCancelled())
+                if (blockUpdateEvent1204.isCancelled()) {
+                    promise.trySuccess();
                     return;
+                }
 
                 if (blockUpdateEvent1204.getBlockData() != blockData) {
                     ClientboundBlockUpdatePacket newPacket = new ClientboundBlockUpdatePacket(pos, ((CraftBlockData) blockUpdateEvent1204.getBlockData()).getState());

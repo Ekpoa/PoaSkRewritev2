@@ -425,7 +425,7 @@ public class ExprSecMetadataPacket extends SectionExpression<Object> {
     }
 
     @Override public boolean isSingle() { return true; }
-    @Override public Class<? extends Metadata> getReturnType() { return Metadata.class; }
+    @Override public Class<?> getReturnType() { return Object.class; }
     @Override public String toString(@Nullable Event event, boolean debug) {
         return "new metadata packet with id " + (idExpr == null ? "?" : Objects.toString(idExpr.toString(event, debug)));
     }

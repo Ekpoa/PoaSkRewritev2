@@ -2,6 +2,7 @@ poa\packets\CameraPacket262.class
 poa\util\EntityTypeFromString262.class
 poa\packets\HeadRotPacket262.class
 poa\util\PoaPlugin262.class
+poa\util\RefreshPlayer262.class
 poa\packets\SendPayloadPacket262.class
 poa\packets\packetListener\events\SoundEvent262.class
 poa\StartAutoSpinAttack262.class
@@ -14,6 +15,7 @@ poa\packets\packetListener\events\PlayerActionEvent262.class
 poa\blocks\SetFast262.class
 poa\packets\packetListener\events\ChunkDataPacketEvent262$FakeBlock.class
 poa\packets\AnimationPacket262.class
+poa\packets\ChangeVision262.class
 poa\guardian\GuardianBeam262.class
 poa\packets\packetListener\PacketHandler262.class
 poa\packets\FakeEntity262.class
