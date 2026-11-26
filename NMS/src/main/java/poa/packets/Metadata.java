@@ -449,20 +449,20 @@ public class Metadata {
             case "1202" -> metadata1202.setBodyRotation(x, y, z);
             case "1204" -> metadata1204.setBodyRotation(x, y, z);
             case "1206" -> metadata1206.setBodyRotation(x, y, z);
-            case "121" -> metadata121.setHeadRotation(x, y, z);
-            case "1211" -> metadata1211.setHeadRotation(x, y, z);
-            case "1213" -> metadata1213.setHeadRotation(x, y, z);
-            case "1214" -> metadata1214.setHeadRotation(x, y, z);
-            case "1215" -> metadata1215.setHeadRotation(x, y, z);
-            case "1216" -> metadata1216.setHeadRotation(x, y, z);
-            case "1217" -> metadata1217.setHeadRotation(x, y, z);
-            case "1218" -> metadata1218.setHeadRotation(x, y, z);
-            case "1219" -> metadata1219.setHeadRotation(x, y, z);
-            case "12110" -> metadata12110.setHeadRotation(x, y, z);
-            case "12111" -> metadata12111.setHeadRotation(x, y, z);
-            case "2612" -> metadata2612.setHeadRotation(x, y, z);
-            case "262" -> metadata262.setHeadRotation(x, y, z);
-            case "263" -> metadata263.setHeadRotation(x, y, z);
+            case "121" -> metadata121.setBodyRotation(x, y, z);
+            case "1211" -> metadata1211.setBodyRotation(x, y, z);
+            case "1213" -> metadata1213.setBodyRotation(x, y, z);
+            case "1214" -> metadata1214.setBodyRotation(x, y, z);
+            case "1215" -> metadata1215.setBodyRotation(x, y, z);
+            case "1216" -> metadata1216.setBodyRotation(x, y, z);
+            case "1217" -> metadata1217.setBodyRotation(x, y, z);
+            case "1218" -> metadata1218.setBodyRotation(x, y, z);
+            case "1219" -> metadata1219.setBodyRotation(x, y, z);
+            case "12110" -> metadata12110.setBodyRotation(x, y, z);
+            case "12111" -> metadata12111.setBodyRotation(x, y, z);
+            case "2612" -> metadata2612.setBodyRotation(x, y, z);
+            case "262" -> metadata262.setBodyRotation(x, y, z);
+            case "263" -> metadata263.setBodyRotation(x, y, z);
         }
     }
 
